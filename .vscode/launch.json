@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "C/C++ Runner: Debug Session",
+      "type": "lldb",
+      "request": "launch",
+      "args": [],
+      "cwd": "/Users/abujunayed/ai_learning_journey/AI_learning_journey/DSA",
+      "program": "/Users/abujunayed/ai_learning_journey/AI_learning_journey/DSA/build/Debug/outDebug"
+    }
+  ]
+}
